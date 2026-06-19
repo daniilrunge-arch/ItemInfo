@@ -1,0 +1,12 @@
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.csproj.AssemblyReference.cache
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.AssemblyInfoInputs.cache
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.AssemblyInfo.cs
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.csproj.CoreCompileInputs.cache
+C:\Users\ПК\Desktop\iteminfo\bin\Debug\net9.0\ItemInfo.deps.json
+C:\Users\ПК\Desktop\iteminfo\bin\Debug\net9.0\ItemInfo.dll
+C:\Users\ПК\Desktop\iteminfo\bin\Debug\net9.0\ItemInfo.pdb
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.dll
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\refint\ItemInfo.dll
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ItemInfo.pdb
+C:\Users\ПК\Desktop\iteminfo\obj\Debug\net9.0\ref\ItemInfo.dll
